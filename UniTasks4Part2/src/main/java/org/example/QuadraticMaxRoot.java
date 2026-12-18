@@ -1,7 +1,9 @@
 package org.example;
 
+import org.example.trinomial.QuadraticTrinomial;
 import java.util.NoSuchElementException;
 import java.util.Objects;
+
 
 public class QuadraticMaxRoot {
     private final QuadraticTrinomial trinomial;

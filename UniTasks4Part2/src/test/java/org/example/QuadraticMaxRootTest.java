@@ -3,6 +3,7 @@ package org.example;
 import org.junit.jupiter.api.Test;
 import java.util.NoSuchElementException;
 import static org.junit.jupiter.api.Assertions.*;
+import org.example.trinomial.QuadraticTrinomial;
 
 class QuadraticMaxRootSolverTest {
     private static final double DELTA = 1e-9;
