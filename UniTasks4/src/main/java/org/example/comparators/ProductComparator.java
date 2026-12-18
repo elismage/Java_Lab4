@@ -13,6 +13,7 @@ public class ProductComparator implements Comparator<Product> {
         return p1.getSpecification().compareTo(p2.getSpecification());
 
     }
+    //-1 при p1 идет ранье, 0 равны, +1 p1 идет позже
 
 
 }

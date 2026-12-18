@@ -5,10 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e9aca9d3-652e-492b-8aaf-bb71dde1cf2b" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UniTasks4/target/UniTasks4-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/UniTasks4/target/UniTasks4-1.0-SNAPSHOT.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UniTasks4Part2/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/UniTasks4Part2/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UniTasks4/src/main/java/org/example/comparators/ComparatorDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/UniTasks4/src/main/java/org/example/comparators/ComparatorDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UniTasks4/src/main/java/org/example/comparators/ProductComparator.java" beforeDir="false" afterPath="$PROJECT_DIR$/UniTasks4/src/main/java/org/example/comparators/ProductComparator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UniTasks4/src/main/java/org/example/functions/Functional.java" beforeDir="false" afterPath="$PROJECT_DIR$/UniTasks4/src/main/java/org/example/functions/Functional.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -73,7 +73,23 @@
       <command value="mvn clean install" />
     </option>
   </component>
-  <component name="RunManager" selected="JUnit.GoodsSortingTest">
+  <component name="RunManager" selected="JUnit.QuadraticMaxRootSolverTest">
+    <configuration name="FunctionsAndFunctionalsTest.testFunctions" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="UniTasks4 (1)" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example" />
+      <option name="MAIN_CLASS_NAME" value="org.example.FunctionsAndFunctionalsTest" />
+      <option name="METHOD_NAME" value="testFunctions" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="GoodsSortingTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="UniTasks4 (1)" />
       <extension name="coverage">
@@ -84,6 +100,36 @@
       </extension>
       <option name="PACKAGE_NAME" value="org.example" />
       <option name="MAIN_CLASS_NAME" value="org.example.GoodsSortingTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="QuadraticMaxRootSolverTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="UniTasks4" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example" />
+      <option name="MAIN_CLASS_NAME" value="org.example.QuadraticMaxRootSolverTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="QuadraticTrinomialTest (1)" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="UniTasks4 (1)" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example" />
+      <option name="MAIN_CLASS_NAME" value="org.example.QuadraticTrinomialTest" />
       <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -106,6 +152,9 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.QuadraticMaxRootSolverTest" />
+        <item itemvalue="JUnit.QuadraticTrinomialTest (1)" />
+        <item itemvalue="JUnit.FunctionsAndFunctionalsTest.testFunctions" />
         <item itemvalue="JUnit.GoodsSortingTest" />
         <item itemvalue="JUnit.QuadraticTrinomialTest" />
       </list>
